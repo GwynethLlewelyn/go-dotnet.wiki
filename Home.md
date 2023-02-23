@@ -1,0 +1,1 @@
+This is a (mostly abandoned) fork of https://github.com/matiasinsaurralde/go-dotnet which I'm sort of attempting to get to work under Go 1.20 or later and a more current version of .NET (at least 6.X, possibly 7.x). So far, no luck :-(
